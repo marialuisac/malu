@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Seu Nome</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ff6600;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    h2 {
+      color: #ff6600;
+      margin-bottom: 1rem;
+    }
+
+    .sobre {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .sobre img {
+      width: 180px;
+      border-radius: 50%;
+    }
+
+    .projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #333;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Seu Nome</h1>
+    <p>Designer | Criativo | Inovador</p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <div class="sobre">
+      <img src="https://via.placeholder.com/180" alt="Foto de perfil">
+      <p>
+        Olá! Eu sou [Seu Nome], apaixonada por design e criação de soluções visuais.  
+        Aqui você vai encontrar alguns dos meus trabalhos e experimentos criativos.  
+        Sempre buscando unir estética e funcionalidade.
+      </p>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Projeto 1">
+        <h3>Projeto 1</h3>
+        <p>Breve descrição do projeto.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Projeto 2">
+        <h3>Projeto 2</h3>
+        <p>Breve descrição do projeto.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Projeto 3">
+        <h3>Projeto 3</h3>
+        <p>Breve descrição do projeto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>📧 seuemail@email.com</p>
+    <p>🔗 <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | <a href="https://www.behance.net" target="_blank">Behance</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Seu Nome - Portfólio</p>
+  </footer>
+</body>
+</html>
